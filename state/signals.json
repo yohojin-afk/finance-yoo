@@ -1,8 +1,8 @@
 {
   "AAPL": {
     "stage2": {
-      "active": false,
-      "days_done": 0
+      "active": true,
+      "days_done": 1
     },
     "stage3": {
       "active": false,
@@ -13,10 +13,16 @@
       "days_done": 0
     },
     "stage3_completed_before": false,
-    "last_processed_date": "2026-12-09",
+    "last_processed_date": "2026-12-10",
     "last_status": {
-      "alerts": [],
-      "stop_loss_price": 318.6449890136719,
+      "alerts": [
+        {
+          "stage": "stage2",
+          "headline": "60일선 매수 구간 1/5일차 — 남은 현금의 50% 분할매수",
+          "detail": "종가 $341.43, 60일선 $344.28. 5거래일 분할매수 계획의 1일차."
+        }
+      ],
+      "stop_loss_price": 317.0429901123047,
       "stop_loss_triggered": false
     }
   },
@@ -31,19 +37,19 @@
     },
     "stage4": {
       "active": true,
-      "days_done": 21
+      "days_done": 22
     },
     "stage3_completed_before": true,
-    "last_processed_date": "2026-12-09",
+    "last_processed_date": "2026-12-10",
     "last_status": {
       "alerts": [
         {
           "stage": "stage4",
-          "headline": "120선 아래 RSI 과매도 매수 구간 21/40일차 — 남은 현금 100% 분할매수",
-          "detail": "종가 $132.82, RSI14 33.7. 최대 40거래일 분할매수 계획의 21일차."
+          "headline": "120선 아래 RSI 과매도 매수 구간 22/40일차 — 남은 현금 100% 분할매수",
+          "detail": "종가 $125.57, RSI14 31.0. 최대 40거래일 분할매수 계획의 22일차."
         }
       ],
-      "stop_loss_price": 116.8740005493164,
+      "stop_loss_price": 119.53800659179687,
       "stop_loss_triggered": false
     }
   },
@@ -58,19 +64,24 @@
     },
     "stage4": {
       "active": true,
-      "days_done": 12
+      "days_done": 13
     },
     "stage3_completed_before": true,
-    "last_processed_date": "2026-12-09",
+    "last_processed_date": "2026-12-10",
     "last_status": {
       "alerts": [
         {
+          "stage": "stage1",
+          "headline": "20일선 터치 — 가용 현금의 10% 매수",
+          "detail": "종가 $67.44, 20일선 $72.71 부근 도달."
+        },
+        {
           "stage": "stage4",
-          "headline": "120선 아래 RSI 과매도 매수 구간 12/40일차 — 남은 현금 100% 분할매수",
-          "detail": "종가 $72.19, RSI14 44.5. 최대 40거래일 분할매수 계획의 12일차."
+          "headline": "120선 아래 RSI 과매도 매수 구간 13/40일차 — 남은 현금 100% 분할매수",
+          "detail": "종가 $67.44, RSI14 38.8. 최대 40거래일 분할매수 계획의 13일차."
         }
       ],
-      "stop_loss_price": 64.16100082397462,
+      "stop_loss_price": 64.97100219726563,
       "stop_loss_triggered": false
     }
   },
@@ -85,19 +96,19 @@
     },
     "stage4": {
       "active": true,
-      "days_done": 12
+      "days_done": 13
     },
     "stage3_completed_before": true,
-    "last_processed_date": "2026-12-09",
+    "last_processed_date": "2026-12-10",
     "last_status": {
       "alerts": [
         {
           "stage": "stage4",
-          "headline": "120선 아래 RSI 과매도 매수 구간 12/40일차 — 남은 현금 100% 분할매수",
-          "detail": "종가 $61.32, RSI14 42.5. 최대 40거래일 분할매수 계획의 12일차."
+          "headline": "120선 아래 RSI 과매도 매수 구간 13/40일차 — 남은 현금 100% 분할매수",
+          "detail": "종가 $57.71, RSI14 34.5. 최대 40거래일 분할매수 계획의 13일차."
         }
       ],
-      "stop_loss_price": 55.151998901367186,
+      "stop_loss_price": 55.1879997253418,
       "stop_loss_triggered": false
     }
   },
@@ -112,19 +123,19 @@
     },
     "stage4": {
       "active": true,
-      "days_done": 12
+      "days_done": 13
     },
     "stage3_completed_before": true,
-    "last_processed_date": "2026-12-09",
+    "last_processed_date": "2026-12-10",
     "last_status": {
       "alerts": [
         {
           "stage": "stage4",
-          "headline": "120선 아래 RSI 과매도 매수 구간 12/40일차 — 남은 현금 100% 분할매수",
-          "detail": "종가 $49.12, RSI14 43.2. 최대 40거래일 분할매수 계획의 12일차."
+          "headline": "120선 아래 RSI 과매도 매수 구간 13/40일차 — 남은 현금 100% 분할매수",
+          "detail": "종가 $44.38, RSI14 38.0. 최대 40거래일 분할매수 계획의 13일차."
         }
       ],
-      "stop_loss_price": 43.370998764038085,
+      "stop_loss_price": 44.20799903869629,
       "stop_loss_triggered": false
     }
   },
@@ -139,20 +150,25 @@
     },
     "stage4": {
       "active": true,
-      "days_done": 12
+      "days_done": 13
     },
     "stage3_completed_before": true,
-    "last_processed_date": "2026-12-09",
+    "last_processed_date": "2026-12-10",
     "last_status": {
       "alerts": [
         {
+          "stage": "stop_loss",
+          "headline": "손절 신호 — 전일 대비 -10% 이상 하락",
+          "detail": "전일 종가 $36.05 → 오늘 종가 $30.56 (-15.2%)."
+        },
+        {
           "stage": "stage4",
-          "headline": "120선 아래 RSI 과매도 매수 구간 12/40일차 — 남은 현금 100% 분할매수",
-          "detail": "종가 $36.05, RSI14 39.7. 최대 40거래일 분할매수 계획의 12일차."
+          "headline": "120선 아래 RSI 과매도 매수 구간 13/40일차 — 남은 현금 100% 분할매수",
+          "detail": "종가 $30.56, RSI14 37.1. 최대 40거래일 분할매수 계획의 13일차."
         }
       ],
-      "stop_loss_price": 29.385001373291015,
-      "stop_loss_triggered": false
+      "stop_loss_price": 32.444999313354494,
+      "stop_loss_triggered": true
     }
   },
   "UPRO": {
@@ -169,10 +185,10 @@
       "days_done": 0
     },
     "stage3_completed_before": false,
-    "last_processed_date": "2026-12-09",
+    "last_processed_date": "2026-12-10",
     "last_status": {
       "alerts": [],
-      "stop_loss_price": 107.9370002746582,
+      "stop_loss_price": 107.99099807739258,
       "stop_loss_triggered": false
     }
   },
@@ -183,23 +199,23 @@
     },
     "stage3": {
       "active": true,
-      "days_done": 3
+      "days_done": 4
     },
     "stage4": {
       "active": false,
       "days_done": 0
     },
     "stage3_completed_before": true,
-    "last_processed_date": "2026-12-09",
+    "last_processed_date": "2026-12-10",
     "last_status": {
       "alerts": [
         {
           "stage": "stage3",
-          "headline": "120일선 매수 구간 3/5일차 — 남은 현금의 50% 분할매수",
-          "detail": "종가 $349.02, 120일선 $370.10. 5거래일 분할매수 계획의 3일차."
+          "headline": "120일선 매수 구간 4/5일차 — 남은 현금의 50% 분할매수",
+          "detail": "종가 $347.87, 120일선 $369.62. 5거래일 분할매수 계획의 4일차."
         }
       ],
-      "stop_loss_price": 328.2300109863281,
+      "stop_loss_price": 314.1179901123047,
       "stop_loss_triggered": false
     }
   },
@@ -217,10 +233,10 @@
       "days_done": 0
     },
     "stage3_completed_before": false,
-    "last_processed_date": "2026-12-09",
+    "last_processed_date": "2026-12-10",
     "last_status": {
       "alerts": [],
-      "stop_loss_price": 0.592199993133545,
+      "stop_loss_price": 0.6587999939918519,
       "stop_loss_triggered": false
     }
   }
